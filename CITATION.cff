@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the exact archived version used in your research."
+type: software
+title: "Organoid Growth Tracker: A Fiji/ImageJ macro for longitudinal organoid growth and treatment response analysis"
+authors:
+  - family-names: "Akinlalu"
+    given-names: "Alfred"
+    affiliation: "Department of Electrical and Computer Engineering, University of Denver"
+    orcid: "https://orcid.org/0000-0003-4435-9392"
+  - family-names: "Ogberefor"
+    given-names: "Emmanuel"
+    affiliation: "Department of Electrical and Computer Engineering, University of Denver"
+  - family-names: "Sun"
+    given-names: "Dali"
+    affiliation: "Department of Electrical and Computer Engineering, University of Denver"
+version: "0.1.0"
+abstract: "An ImageJ/Fiji macro for longitudinal tracking, projected area measurement, and pre- and post-treatment growth kinetics analysis of individual organoids from brightfield time-lapse images. This initial archival release preserves the original macro developed for pancreatic cancer organoid analysis."
+keywords:
+  - organoids
+  - ImageJ
+  - Fiji
+  - time-lapse microscopy
+  - organoid tracking
+  - brightfield microscopy
+  - drug response
+  - growth kinetics
