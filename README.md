@@ -5,7 +5,7 @@ An ImageJ/Fiji macro for longitudinal tracking, projected area measurement, and 
 
 ## About this release
 
-Version 0.1.0 is the initial archival release of the original research macro, `org_track_v2.ijm`, developed for longitudinal analysis of pancreatic cancer organoids in an avocado-based treatment study. The macro retains its original internal v2 designation and source code. Later releases may expand its functionality and compatibility with other imaging systems.
+Version 0.1.0 is the initial archival release of the original research macro, `ogt.ijm`, developed for longitudinal analysis of pancreatic cancer organoids in an avocado-based treatment study. The macro retains its original internal v2 designation and source code. Later releases may expand its functionality and compatibility with other imaging systems.
 
 This release is intended for research use and reproducibility of the original workflow. It is not a general-purpose, independently validated organoid tracking plugin, and it does not control a microscope or acquire images.
 
@@ -29,7 +29,7 @@ This release is intended for research use and reproducibility of the original wo
 
 ## Getting started
 
-1. Download `org_track_v2.ijm` from the release corresponding to the analysis you want to reproduce.
+1. Download `ogt.ijm` from the release corresponding to the analysis you want to reproduce.
 2. Open Fiji. Save a copy of your source TIFF stack, and close unrelated images, ROI Manager entries and Results tables. The macro changes image calibration and uses the shared ROI Manager and Results table.
 3. Open the copied stack and ensure it is 8-bit grayscale (Image > Type > 8-bit).
 4. Open the macro through Plugins > Macros > Run and select the IJM file.
